@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=Node
+comment1.params=index\ w\ h
+comment1.target=Node(int,\ double,\ double)
+comment2.params=index\ w\ h\ c
+comment2.target=Node(int,\ double,\ double,\ java.awt.Color)
+comment3.params=index\ x\ y\ w\ h\ c
+comment3.target=Node(int,\ double,\ double,\ double,\ double,\ java.awt.Color)
+comment4.params=
+comment4.target=int\ getIndex()
+numComments=5

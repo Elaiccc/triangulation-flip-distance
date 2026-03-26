@@ -1,0 +1,15 @@
+#BlueJ class context
+comment0.target=ConsoleFlip
+comment0.text=\n\ Write\ a\ description\ of\ class\ Flip\ here.\n\ \n\ @Ziyi\ Liu\n
+comment1.params=n\ trialN
+comment1.target=ConsoleFlip(int,\ int)
+comment1.text=\n\ Constructor\ for\ objects\ of\ class\ Flip\n
+comment2.params=
+comment2.target=int\ solve()
+comment3.params=
+comment3.target=int\ solve2()
+comment4.params=
+comment4.target=void\ generateTriangulation()
+comment5.params=args
+comment5.target=void\ main(java.lang.String[])
+numComments=6

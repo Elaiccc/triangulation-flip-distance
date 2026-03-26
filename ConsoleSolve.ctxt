@@ -1,0 +1,17 @@
+#BlueJ class context
+comment0.target=ConsoleSolve
+comment0.text=\n\ Write\ a\ description\ of\ class\ Solve\ here.\n\ \n\ @Ziyi\ Liu\ \n
+comment1.params=n\ s1\ s2
+comment1.target=ConsoleSolve(int,\ java.lang.String,\ java.lang.String)
+comment1.text=\n\ Constructor\ for\ objects\ of\ class\ Solve\n
+comment2.params=
+comment2.target=int\ getAnswer()
+comment3.params=
+comment3.target=int\ solve()
+comment4.params=
+comment4.target=void\ generateTriangulation()
+comment5.params=s1\ s2
+comment5.target=void\ readTriangulation(java.lang.String,\ java.lang.String)
+comment6.params=args
+comment6.target=void\ main(java.lang.String[])
+numComments=7

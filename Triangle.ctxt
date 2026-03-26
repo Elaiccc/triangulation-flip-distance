@@ -1,0 +1,25 @@
+#BlueJ class context
+comment0.target=Triangle
+comment1.params=v1\ v2\ v3
+comment1.target=Triangle(int,\ int,\ int)
+comment10.params=
+comment10.target=int\ getV2()
+comment11.params=
+comment11.target=int\ getV3()
+comment2.params=e
+comment2.target=boolean\ contains(Edge)
+comment3.params=e
+comment3.target=boolean\ matchE1(Edge)
+comment4.params=e
+comment4.target=boolean\ matchE2(Edge)
+comment5.params=e
+comment5.target=boolean\ matchE3(Edge)
+comment6.params=e
+comment6.target=int\ oppose(Edge)
+comment7.params=e
+comment7.target=int\ start(Edge)
+comment8.params=e
+comment8.target=int\ end(Edge)
+comment9.params=
+comment9.target=int\ getV1()
+numComments=12

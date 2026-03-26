@@ -1,0 +1,35 @@
+#BlueJ class context
+comment0.target=TriangulationFlip
+comment0.text=\n\ TriangulationFlip.java\ <p>\n\ \n
+comment1.params=
+comment1.target=void\ init()
+comment1.text=the\ run\ method,\ draw\ the\ inital\ graphics
+comment10.params=point
+comment10.target=void\ mousePressed(acm.graphics.GPoint)
+comment10.text=create\ a\ bouncy\ ball\ when\ mouse\ is\ pressed
+comment11.params=
+comment11.target=void\ redraw()
+comment11.text=\n\ \ \ \ void\ calcDegree(Triangulation\ triang)\ {\n\ \ \ \ \ \ \ \ totalDeg\ \=\ new\ int[n];\n\ \ \ \ \ \ \ \ maxDeg\ \=\ 0;\n\ \ \ \ \ \ \ \ \n\ \ \ \ \ \ \ \ triang.calcDeg(totalDeg);\n\ \ \ \ \ \ \ \ \n\ \ \ \ \ \ \ \ maxDeg\ \=\ 0;\n\ \ \ \ \ \ \ \ for\ (int\ i\:\ totalDeg)\ {\n\ \ \ \ \ \ \ \ \ \ \ \ maxDeg\ \=\ Math.max(maxDeg,\ i);\n\ \ \ \ \ \ \ \ }\n\ \ \ \ }\n
+comment12.params=
+comment12.target=void\ updateForwardBackwardButtons()
+comment13.params=
+comment13.target=void\ generateTriangulation()
+comment14.params=args
+comment14.target=void\ main(java.lang.String[])
+comment2.params=
+comment2.target=void\ drawGUI()
+comment3.params=evt
+comment3.target=void\ actionPerformed(java.awt.event.ActionEvent)
+comment4.params=k\ s
+comment4.target=void\ readTriangulation(int,\ java.lang.String)
+comment5.params=
+comment5.target=boolean\ isSimpleCase()
+comment6.params=start\ end\ solN
+comment6.target=void\ solve(int,\ int,\ int)
+comment7.params=t1\ d\ lineN
+comment7.target=int\ findFreeMoves(Triangulation,\ Triangulation,\ int)
+comment8.params=
+comment8.target=boolean\ findNextMove()
+comment9.params=k
+comment9.target=void\ fixTriangulation(int)
+numComments=15
